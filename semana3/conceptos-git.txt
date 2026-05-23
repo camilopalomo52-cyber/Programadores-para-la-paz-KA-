@@ -1,0 +1,17 @@
+Repositorio: Es el espacio donde se almacena todo el proyecto junto con 
+su historial de cambios. Funciona como una carpeta inteligente que no solo 
+guarda los archivos actuales, sino también cada versión anterior del proyecto. 
+Permite que varias personas trabajen sobre el mismo código sin perder nada 
+de lo que se ha hecho antes y facilita la colaboración entre equipos.
+
+Commit: Es el registro de un cambio realizado en el proyecto. Cada commit 
+guarda una foto del estado del proyecto en ese momento exacto, junto con 
+un mensaje que explica qué se modificó y por qué. Es como un punto de 
+guardado en un videojuego, al que puedes volver si algo sale mal más adelante. 
+Sin los commits sería imposible saber qué cambió y cuándo.
+
+Push: Es el comando que envía los cambios guardados localmente hacia el 
+repositorio remoto, en este caso GitHub. Sin este comando los cambios solo 
+existen en el computador de quien los hizo y nadie más puede verlos. 
+El push es lo que hace que el trabajo quede publicado, respaldado y 
+accesible desde cualquier lugar o dispositivo.
