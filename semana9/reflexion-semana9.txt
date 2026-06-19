@@ -1,0 +1,11 @@
+Es importante que las plataformas tecnológicas funcionen de manera
+estable y segura en un servidor porque las comunidades dependen de
+ellas para acceder a información y servicios esenciales. Un servidor
+estable garantiza que los usuarios puedan conectarse en cualquier
+momento sin interrupciones. La seguridad protege los datos personales
+de las personas que usan la plataforma. Sin estabilidad, los servicios
+pueden fallar cuando más se necesitan. Los logs permiten detectar
+problemas antes de que afecten a los usuarios. Un servidor seguro
+evita que personas malintencionadas accedan a información privada.
+La estabilidad genera confianza en la comunidad que usa la plataforma.
+Por eso es fundamental mantener los servidores monitoreados y seguros.

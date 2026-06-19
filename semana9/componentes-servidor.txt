@@ -1,0 +1,19 @@
+Sistema operativo:
+Es el software base que permite ejecutar todos los programas.
+En Termux usamos Linux sobre Android.
+
+Node.js:
+Permite ejecutar JavaScript fuera del navegador.
+Es el motor que corre el archivo server.js.
+
+Aplicación server.js:
+Es el archivo que contiene el código del servidor.
+Define las rutas y respuestas de la aplicación.
+
+Puerto:
+Es el canal por donde el servidor recibe solicitudes.
+En esta actividad usamos el puerto 3000.
+
+Logs:
+Son registros que guardan la actividad del servidor.
+Permiten detectar errores y monitorear el sistema.
